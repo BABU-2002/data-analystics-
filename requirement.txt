@@ -1,7 +1,6 @@
 Django
-numpy
 pandas
+numpy
 matplotlib
-
-
-
+gunicorn
+whitenoise
